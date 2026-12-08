@@ -23,5 +23,7 @@ If you want to follow my progress, stick around. I'll be posting what I build an
 
 ## Find me
 
-- GitHub: [@williamcali](https://github.com/williamcali)
-- 
+- Discord: [@itswilliamdev](https://discord.com/users/1406167280655794227)
+- Instagram: [@Wills](https://www.instagram.com/will_lou07?lqvp=a3drZTM4M2Fvc2lt)
+- Facebook: [@William Louis Calingayan](https://www.facebook.com/share/1A6w9VF5Mp/)
+- itch.io: [@williamcali](https://williamcali.itch.io)
